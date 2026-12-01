@@ -1,51 +1,74 @@
-.container{
-    text-align: center;
-    padding: 1em;
-    background-color: #ffffff;
-    color: #645959;
-    display: flex;
-    justify-self: center;
-    align-items: center;
-    flex-direction: column;
-    margin-bottom: 1rem;
-    margin-top: 1rem;
+.about {
+  padding-block: var(--section-y);
+  background: var(--color-surface);
 }
 
-video{
-    display: block;
-    max-width: 60vh;
-    margin: 0 auto;
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
 }
 
-.container h2{
-    margin: 0.5em;
-    font-family: "Shippori Antique B1";
-    font-size: 2em;
+.about-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--color-ink);
+  box-shadow: var(--shadow-md);
 }
 
-.container p{
-    font-family: "Shippori Antique B1";
-    margin: 1em;
-    max-width:65ch;
-    text-align: center;
+.about-media video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
-
-/*TABLET*/
-@media only screen and (min-width: 768px) and (max-width: 1023px){
-    video{
-        max-width: 90%;
-    }
+.about-content .eyebrow {
+  margin-bottom: 0.85rem;
 }
 
-
-/*ESCRITORIO*/
-@media only screen and (min-width: 1024PX){
-    video{
-        max-width: 90%;
-    }
-    .container p{
-        max-width: 110ch;
-    }
+.about-content h2 {
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  text-transform: uppercase;
 }
 
+.about-content p:not(.eyebrow) {
+  max-width: 60ch;
+  margin-top: 1.15rem;
+  color: var(--color-muted);
+  line-height: 1.8;
+}
+
+.about-points {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.9rem;
+}
+
+.about-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.about-points i {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--color-brand-strong);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-media {
+    order: -1;
+  }
+}

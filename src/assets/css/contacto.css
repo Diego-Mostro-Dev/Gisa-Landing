@@ -1,140 +1,149 @@
-
-.wraper-contacto{
-    max-width: 100%;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: rgba(66 128 145 / 65%);
+.contact {
+  position: relative;
+  padding-block: var(--section-y);
+  background: var(--color-ink);
+  color: #ffffff;
 }
 
-.titulo-contacto{
-    text-align: center;
-    font-size: 1.5em;
-    margin: 1.5em;
-    color: white;
-    font-family: "Shippori Antique B1";
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
 }
 
-.formulario{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 2em;
-    max-width: 100%;
-    height: auto;
+.contact-copy .eyebrow {
+  color: var(--color-brand);
 }
 
-label{
-    font-size: 1.5em;
-    color: #FFFFFF;
-    margin-bottom: 0.5em;
-    font-family: "Shippori Antique B1";
+.contact-copy h2 {
+  color: #ffffff;
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  text-transform: uppercase;
 }
 
-.entrada {
-    font-size: 1em;
-    height: 1.5em;
-    margin-bottom: 0.5em;
-    width: 18em;
-    font-family: "Shippori Antique B1";
+.contact-copy > p:not(.eyebrow) {
+  max-width: 48ch;
+  margin-top: 1.25rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.8;
 }
 
-.entrada[name="user_name"]::placeholder{
-    font-size: 100%;
-    font-family: "Shippori Antique B1";
+.contact-list {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 2.1rem;
 }
 
-.entrada[name="user_email"]::placeholder {
-    font-size: 100%;
-    font-family: "Shippori Antique B1";
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.95rem;
 }
 
-.textarea::placeholder {
-    font-size: 70%;
-    font-family: "Shippori Antique B1";
+.contact-list i {
+  color: var(--color-brand);
+  font-size: 1.15rem;
 }
 
-textarea{
-    font-size: 1.3em;
-    width: 100%;
-    height: 8em;
-    font-family: "Shippori Antique B1";
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2.1rem;
 }
 
-button {
-    max-width: fit-content; 
-    max-height: fit-content;
-    margin: 0 auto;
-    margin-top: 1em;
-    background: none; 
-    border: none; 
-    padding: 0; 
-    cursor: pointer; 
+.contact-card {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-lg);
 }
 
-.icono-enviar i {
-    font-size: 1.5rem; 
-    padding-bottom: 1em;
+.contact-card-title {
+  margin-bottom: 1.4rem;
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
+  text-transform: uppercase;
 }
 
-
-/*TABLET*/
-@media only screen and (min-width: 768px) and (max-width: 1023px){
-    .entrada {
-        width: 35em;
-        text-align: left;
-    }
-    .titulo-contacto{
-        font-size: 1.8em;
-    }
-    .formulario{
-        align-items:center;
-        text-align: left;
-    }
-
-    .icono-enviar i {
-        font-size: 1.5rem;
-        padding-bottom: 1em;
-    }
-    .entrada {
-        width: 80vh;
-    }
-    textarea{
-        width: 80vh;
-    }
+.form-status {
+  margin-bottom: 1.2rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
 }
 
+.form-status.is-success {
+  border: 1px solid rgba(31, 157, 106, 0.35);
+  background: rgba(31, 157, 106, 0.1);
+  color: #157a52;
+}
 
-/*ESCRITORIO*/
-@media only screen and (min-width: 1024PX){
-    .entrada {
-        width: 35em;
-    }
-    .titulo-contacto{
-        font-size: 1.8em;
-    }
-    .formulario{
-        align-items:center;
-    }
+.form-status.is-error {
+  border: 1px solid rgba(201, 74, 74, 0.35);
+  background: rgba(201, 74, 74, 0.1);
+  color: #a83434;
+}
 
-    .icono-enviar i {
-        font-size: 2rem;
-        margin: 0 auto;
-        padding-bottom: 1em;
-        padding-top: 1em;
-    }
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.1rem;
+}
 
-    .icono-enviar:hover{
-        transform: scale(1.2);
-        transition: width 0.5s, height 0.5s;
-    }
-    .entrada {
-        width: 80vh;
-    }
-    textarea{
-        width: 80vh;
-    }
-} 
+.form-field label {
+  color: var(--color-steel);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.form-field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #98a2b3;
+}
+
+.form-field input:hover,
+.form-field textarea:hover {
+  border-color: #c8cdd6;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: var(--color-brand-strong);
+  box-shadow: 0 0 0 3px rgba(111, 91, 232, 0.18);
+  outline: none;
+}
+
+.contact-form .btn {
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
