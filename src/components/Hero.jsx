@@ -4,7 +4,7 @@ import "../assets/css/hero.css"
 export default function Hero() {
   return (
     <section id="hero">
-      <h1>Innovacion que construye futuros ✨</h1>
+      <h2>Innovacion que construye futuros ✨</h2>
     </section>
   )
 }

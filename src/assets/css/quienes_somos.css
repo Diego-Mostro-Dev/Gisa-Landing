@@ -17,10 +17,10 @@ video{
     margin: 0 auto;
 }
 
-.container h1{
+.container h2{
     margin: 0.5em;
     font-family: "Shippori Antique B1";
-
+    font-size: 2em;
 }
 
 .container p{

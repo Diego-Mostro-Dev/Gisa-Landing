@@ -19,7 +19,6 @@ export default function Header2() {
 
     const handleMenu =()=>{
         setMenu(!menu)
-        console.log(menu)
     }
     const scrollToSection = (sectionId) => {
         const element = document.getElementById(sectionId);
@@ -32,14 +31,14 @@ export default function Header2() {
     return (
     <>
         <header>
-            <img onClick={redirectToHome} className="logo" src={Logo} alt="Logo" />
-            <button id="abrir" className="abrir-menu" onClick={handleMenu}><i className="bi bi-list"></i></button>
+            <img onClick={redirectToHome} className="logo" src={Logo} alt="Gisa S.A." />
+            <button id="abrir" type="button" className="abrir-menu" onClick={handleMenu} aria-label="Abrir menú"><i className="bi bi-list" aria-hidden="true"></i></button>
             <nav  className={`nav ${menu ? 'visible scale-up-center' : ''}`} id="nav">
-                <button id="cerrar" className="cerrar-menu" onClick={handleMenu}><i className="bi bi-x"></i></button>
+                <button id="cerrar" type="button" className="cerrar-menu" onClick={handleMenu} aria-label="Cerrar menú"><i className="bi bi-x" aria-hidden="true"></i></button>
                 <ul className="nav-list">
-                    <li><span onClick={() => scrollToSection('servicios')}><i className="bi bi-cone-striped"></i> Servicios</span></li>
-                    <li><span onClick={() => scrollToSection('somos-container')}><i className="bi bi-person"></i> Quienes Somos</span></li>
-                    <li><span onClick={() => scrollToSection('Contacto')}><i className="bi bi-envelope"></i> Contacto</span></li>
+                    <li><a href="#servicios" onClick={(e) => { e.preventDefault(); scrollToSection('servicios'); }}><i className="bi bi-cone-striped" aria-hidden="true"></i> Servicios</a></li>
+                    <li><a href="#somos-container" onClick={(e) => { e.preventDefault(); scrollToSection('somos-container'); }}><i className="bi bi-person" aria-hidden="true"></i> Quienes Somos</a></li>
+                    <li><a href="#Contacto" onClick={(e) => { e.preventDefault(); scrollToSection('Contacto'); }}><i className="bi bi-envelope" aria-hidden="true"></i> Contacto</a></li>
                 </ul>
             </nav>
         </header>

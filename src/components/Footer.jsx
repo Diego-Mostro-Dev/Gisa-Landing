@@ -18,8 +18,8 @@ export default function Footer() {
                       <Link to="https://www.instagram.com" target="_blank"><i className="bi bi-instagram"></i></Link>
                     </div>
                     <div className="copyright">
-                      <span  lang="en"onClick={redirectToHome}>Gisa</span>
-                      <p  lang="en"><i className="bi bi-wrench"></i> 
+                      <span onClick={redirectToHome}>Gisa</span>
+                      <p><i className="bi bi-wrench"></i>
                         <Link className="link" to="https://forms.gle/AKEj4NganRNEJkfXA" target="_blank">
                           Trabaja con nosotros
                         </Link>
@@ -28,4 +28,4 @@ export default function Footer() {
             </div>
         </>
     )
-} 
+}

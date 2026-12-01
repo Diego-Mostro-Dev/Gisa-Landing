@@ -32,7 +32,7 @@ header{
     margin-top: 3rem;
 
 }
-.nav-list li span{
+.nav-list li a{
     text-decoration: none;
     color:#ffffff;
     font-size: 1.5rem;
@@ -40,7 +40,7 @@ header{
     padding: 10px;
     font-family: "Shippori Antique B1";
 }
-.nav-list li span:hover{
+.nav-list li a:hover{
     background-color: #faf8f8;
     border-radius: 15px;
     color:#000000;
@@ -113,7 +113,7 @@ header{
 
 
 
-    .nav-list li span{
+    .nav-list li a{
         text-decoration: none;
         color:#ffff;
         background-color: transparent;
@@ -121,7 +121,7 @@ header{
         font-size: 1.2rem;
     
     }
-    .nav-list li span:hover{
+    .nav-list li a:hover{
         background-color: #faf8f8;
         border-radius: 15px;
         color:#000000;
@@ -132,7 +132,7 @@ header{
     .logo{
         max-width: 6rem;
     }
-    .nav-list li span{
+    .nav-list li a{
         font-size: 1rem;
     }
     .nav-list{
